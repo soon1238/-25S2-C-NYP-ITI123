@@ -8,3 +8,6 @@ For this I am using nodejs version 18 and react 16.8
 You can either run the FE using npm run dev or host it in any apache or nginx server acting as a http server
 
 If you have any query email ngtecksoon@gmail.com
+
+You need to add your own .env file and your own openai keys to run it!!!!
+
